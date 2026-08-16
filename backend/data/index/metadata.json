@@ -1,0 +1,1718 @@
+{
+  "count": 80,
+  "dimension": 384,
+  "items": [
+    {
+      "id": "FAQ-001",
+      "category": "Shipping & Delivery",
+      "question": "How do I track my order?",
+      "answer": "You can track your order in real time by clicking the tracking link sent in your shipping confirmation email, or by logging into your account and visiting the 'My Orders' dashboard. Alternatively, simply provide your Order ID (e.g., #ORD-48201) to this assistant, and we will fetch the live courier status for you.",
+      "keywords": [
+        "track",
+        "order",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "Where is my package?",
+        "Track my shipment",
+        "Check order status"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: How do I track my order?\nAnswer: You can track your order in real time by clicking the tracking link sent in your shipping confirmation email, or by logging into your account and visiting the 'My Orders' dashboard. Alternatively, simply provide your Order ID (e.g., #ORD-48201) to this assistant, and we will fetch the live courier status for you.\nKeywords: track, order, shipping, delivery"
+    },
+    {
+      "id": "FAQ-002",
+      "category": "Shipping & Delivery",
+      "question": "What are your standard shipping times and costs?",
+      "answer": "Standard shipping within the continental US typically delivers within 5 to 7 business days. Standard shipping is completely FREE on all orders of $50 or more. For orders under $50, a flat standard shipping fee of $4.99 is applied at checkout.",
+      "keywords": [
+        "are",
+        "standard",
+        "shipping",
+        "times",
+        "costs",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: What are your standard shipping times and costs?\nAnswer: Standard shipping within the continental US typically delivers within 5 to 7 business days. Standard shipping is completely FREE on all orders of $50 or more. For orders under $50, a flat standard shipping fee of $4.99 is applied at checkout.\nKeywords: are, standard, shipping, times, costs, delivery"
+    },
+    {
+      "id": "FAQ-003",
+      "category": "Shipping & Delivery",
+      "question": "Do you offer express or expedited shipping?",
+      "answer": "Yes, we offer two expedited delivery options at checkout: Express 2-Day Shipping for $12.99 (delivers in 2 business days if placed before 1:00 PM EST) and Overnight Next-Day Shipping for $24.99 (delivers next business day). Expedited orders placed after 1:00 PM EST will ship the next business morning.",
+      "keywords": [
+        "you",
+        "offer",
+        "express",
+        "expedited",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Do you offer express or expedited shipping?\nAnswer: Yes, we offer two expedited delivery options at checkout: Express 2-Day Shipping for $12.99 (delivers in 2 business days if placed before 1:00 PM EST) and Overnight Next-Day Shipping for $24.99 (delivers next business day). Expedited orders placed after 1:00 PM EST will ship the next business morning.\nKeywords: you, offer, express, expedited, shipping, delivery"
+    },
+    {
+      "id": "FAQ-004",
+      "category": "Shipping & Delivery",
+      "question": "Do you ship internationally and what are the delivery times?",
+      "answer": "Yes, we ship to over 65 countries worldwide via DHL Express and FedEx International. International transit times typically range between 7 and 14 business days depending on customs clearance. International shipping rates are calculated at checkout based on weight and destination country.",
+      "keywords": [
+        "you",
+        "ship",
+        "internationally",
+        "are",
+        "delivery",
+        "times",
+        "shipping"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Do you ship internationally and what are the delivery times?\nAnswer: Yes, we ship to over 65 countries worldwide via DHL Express and FedEx International. International transit times typically range between 7 and 14 business days depending on customs clearance. International shipping rates are calculated at checkout based on weight and destination country.\nKeywords: you, ship, internationally, are, delivery, times, shipping"
+    },
+    {
+      "id": "FAQ-005",
+      "category": "Shipping & Delivery",
+      "question": "Are international customs duties and taxes included in my order total?",
+      "answer": "For most major destinations (including Canada, the EU, UK, and Australia), import duties, VAT, and customs fees are calculated and collected during checkout (DDP - Delivered Duty Paid), so there are no surprise fees on delivery. For other countries, customs fees may be assessed upon arrival by your local customs office.",
+      "keywords": [
+        "are",
+        "international",
+        "customs",
+        "duties",
+        "taxes",
+        "included",
+        "order",
+        "total",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Are international customs duties and taxes included in my order total?\nAnswer: For most major destinations (including Canada, the EU, UK, and Australia), import duties, VAT, and customs fees are calculated and collected during checkout (DDP - Delivered Duty Paid), so there are no surprise fees on delivery. For other countries, customs fees may be assessed upon arrival by your local customs office.\nKeywords: are, international, customs, duties, taxes, included, order, total, shipping, delivery"
+    },
+    {
+      "id": "FAQ-006",
+      "category": "Shipping & Delivery",
+      "question": "Can I change my shipping address after placing an order?",
+      "answer": "If your order has not yet been processed or dispatched by our warehouse (usually within 30-60 minutes of placement), our support team can update your shipping address. Once an order is marked as 'Shipped', the address cannot be modified directly, but you may request a package reroute via the carrier's tracking portal (FedEx Delivery Manager or UPS My Choice).",
+      "keywords": [
+        "change",
+        "shipping",
+        "address",
+        "after",
+        "placing",
+        "order",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Can I change my shipping address after placing an order?\nAnswer: If your order has not yet been processed or dispatched by our warehouse (usually within 30-60 minutes of placement), our support team can update your shipping address. Once an order is marked as 'Shipped', the address cannot be modified directly, but you may request a package reroute via the carrier's tracking portal (FedEx Delivery Manager or UPS My Choice).\nKeywords: change, shipping, address, after, placing, order, delivery"
+    },
+    {
+      "id": "FAQ-007",
+      "category": "Shipping & Delivery",
+      "question": "My tracking shows delivered, but I have not received my package. What should I do?",
+      "answer": "First, please check around your porch, building lobby, mailbox, and with neighbors. Couriers occasionally mark packages as delivered up to 24 hours before physical drop-off. If your package does not appear after 24 hours, contact customer support immediately so we can open a tracer investigation with the courier and issue a prompt replacement or refund.",
+      "keywords": [
+        "tracking",
+        "shows",
+        "delivered",
+        "have",
+        "received",
+        "package",
+        "should",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "Where is my package?",
+        "Track my shipment",
+        "Check order status"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: My tracking shows delivered, but I have not received my package. What should I do?\nAnswer: First, please check around your porch, building lobby, mailbox, and with neighbors. Couriers occasionally mark packages as delivered up to 24 hours before physical drop-off. If your package does not appear after 24 hours, contact customer support immediately so we can open a tracer investigation with the courier and issue a prompt replacement or refund.\nKeywords: tracking, shows, delivered, have, received, package, should, shipping, delivery"
+    },
+    {
+      "id": "FAQ-008",
+      "category": "Shipping & Delivery",
+      "question": "Do you deliver to PO Boxes or APO/FPO military addresses?",
+      "answer": "Yes, we ship to US PO Boxes and APO/FPO/DPO military addresses using USPS Priority Mail. Please allow an additional 3-5 business days for transit to military postal facilities.",
+      "keywords": [
+        "you",
+        "deliver",
+        "boxes",
+        "apo",
+        "fpo",
+        "military",
+        "addresses",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Do you deliver to PO Boxes or APO/FPO military addresses?\nAnswer: Yes, we ship to US PO Boxes and APO/FPO/DPO military addresses using USPS Priority Mail. Please allow an additional 3-5 business days for transit to military postal facilities.\nKeywords: you, deliver, boxes, apo, fpo, military, addresses, shipping, delivery"
+    },
+    {
+      "id": "FAQ-009",
+      "category": "Shipping & Delivery",
+      "question": "What happens if my package is lost or damaged during transit?",
+      "answer": "If tracking has not updated in 5 consecutive business days, or if your package arrives with visible physical damage, please reach out to us right away with your Order ID. We will file a carrier claim on your behalf and immediately expedite a replacement order at no additional cost.",
+      "keywords": [
+        "happens",
+        "package",
+        "lost",
+        "damaged",
+        "transit",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: What happens if my package is lost or damaged during transit?\nAnswer: If tracking has not updated in 5 consecutive business days, or if your package arrives with visible physical damage, please reach out to us right away with your Order ID. We will file a carrier claim on your behalf and immediately expedite a replacement order at no additional cost.\nKeywords: happens, package, lost, damaged, transit, shipping, delivery"
+    },
+    {
+      "id": "FAQ-010",
+      "category": "Shipping & Delivery",
+      "question": "Do you deliver on Saturdays and Sundays?",
+      "answer": "Our fulfillment warehouses ship orders Monday through Friday. Weekend residential deliveries may occur depending on the assigned courier (USPS and FedEx Home Delivery frequently deliver on Saturdays and Sundays in select metropolitan areas).",
+      "keywords": [
+        "you",
+        "deliver",
+        "saturdays",
+        "sundays",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Do you deliver on Saturdays and Sundays?\nAnswer: Our fulfillment warehouses ship orders Monday through Friday. Weekend residential deliveries may occur depending on the assigned courier (USPS and FedEx Home Delivery frequently deliver on Saturdays and Sundays in select metropolitan areas).\nKeywords: you, deliver, saturdays, sundays, shipping, delivery"
+    },
+    {
+      "id": "FAQ-011",
+      "category": "Shipping & Delivery",
+      "question": "Will I need to sign for my package upon delivery?",
+      "answer": "Signature confirmation is only required for high-value orders totaling $250 or more, or orders containing select sensitive electronics. If signature is required, this will be noted on your shipment confirmation email.",
+      "keywords": [
+        "need",
+        "sign",
+        "package",
+        "upon",
+        "delivery",
+        "shipping"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Will I need to sign for my package upon delivery?\nAnswer: Signature confirmation is only required for high-value orders totaling $250 or more, or orders containing select sensitive electronics. If signature is required, this will be noted on your shipment confirmation email.\nKeywords: need, sign, package, upon, delivery, shipping"
+    },
+    {
+      "id": "FAQ-012",
+      "category": "Shipping & Delivery",
+      "question": "Why did I receive only part of my order in my package?",
+      "answer": "To get your items to you as quickly as possible, multi-item orders may occasionally ship from separate regional fulfillment centers in multiple parcels. You will receive separate tracking numbers via email for each package at no extra shipping cost.",
+      "keywords": [
+        "did",
+        "receive",
+        "part",
+        "order",
+        "package",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Why did I receive only part of my order in my package?\nAnswer: To get your items to you as quickly as possible, multi-item orders may occasionally ship from separate regional fulfillment centers in multiple parcels. You will receive separate tracking numbers via email for each package at no extra shipping cost.\nKeywords: did, receive, part, order, package, shipping, delivery"
+    },
+    {
+      "id": "FAQ-013",
+      "category": "Shipping & Delivery",
+      "question": "What packaging materials do you use? Are they recyclable?",
+      "answer": "We are committed to sustainability. 100% of our cardboard boxes and paper mailers are made from post-consumer recycled paper, and our polybags are made from biodegradable plant-based starch materials that can be composted or curbside recycled.",
+      "keywords": [
+        "packaging",
+        "materials",
+        "you",
+        "use",
+        "are",
+        "they",
+        "recyclable",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: What packaging materials do you use? Are they recyclable?\nAnswer: We are committed to sustainability. 100% of our cardboard boxes and paper mailers are made from post-consumer recycled paper, and our polybags are made from biodegradable plant-based starch materials that can be composted or curbside recycled.\nKeywords: packaging, materials, you, use, are, they, recyclable, shipping, delivery"
+    },
+    {
+      "id": "FAQ-014",
+      "category": "Shipping & Delivery",
+      "question": "Can I schedule a specific delivery date or time window?",
+      "answer": "Scheduled delivery windows are available for freight and heavy oversized items during checkout. For standard parcel shipments, you can customize delivery windows or request courier hold-for-pickup through FedEx Delivery Manager or UPS My Choice after receiving your tracking code.",
+      "keywords": [
+        "schedule",
+        "specific",
+        "delivery",
+        "date",
+        "time",
+        "window",
+        "shipping"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Can I schedule a specific delivery date or time window?\nAnswer: Scheduled delivery windows are available for freight and heavy oversized items during checkout. For standard parcel shipments, you can customize delivery windows or request courier hold-for-pickup through FedEx Delivery Manager or UPS My Choice after receiving your tracking code.\nKeywords: schedule, specific, delivery, date, time, window, shipping"
+    },
+    {
+      "id": "FAQ-015",
+      "category": "Shipping & Delivery",
+      "question": "Can I pick up my order in person at a physical store or warehouse?",
+      "answer": "Currently, we operate as a direct-to-consumer e-commerce retailer and do not offer in-store or warehouse pickup. All purchases are delivered directly to your designated shipping address.",
+      "keywords": [
+        "pick",
+        "order",
+        "person",
+        "physical",
+        "store",
+        "warehouse",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Can I pick up my order in person at a physical store or warehouse?\nAnswer: Currently, we operate as a direct-to-consumer e-commerce retailer and do not offer in-store or warehouse pickup. All purchases are delivered directly to your designated shipping address.\nKeywords: pick, order, person, physical, store, warehouse, shipping, delivery"
+    },
+    {
+      "id": "FAQ-016",
+      "category": "Shipping & Delivery",
+      "question": "My tracking number shows 'Label Created' or 'Invalid'. Why is it not updating?",
+      "answer": "When our warehouse packages your order, the tracking number is generated immediately, but carrier tracking scans only begin once the parcel is scanned onto the courier truck (typically within 12 to 24 hours on business days). Please check back after 24 hours.",
+      "keywords": [
+        "tracking",
+        "number",
+        "shows",
+        "label",
+        "created",
+        "invalid",
+        "updating",
+        "shipping",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "Where is my package?",
+        "Track my shipment",
+        "Check order status"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: My tracking number shows 'Label Created' or 'Invalid'. Why is it not updating?\nAnswer: When our warehouse packages your order, the tracking number is generated immediately, but carrier tracking scans only begin once the parcel is scanned onto the courier truck (typically within 12 to 24 hours on business days). Please check back after 24 hours.\nKeywords: tracking, number, shows, label, created, invalid, updating, shipping, delivery"
+    },
+    {
+      "id": "FAQ-017",
+      "category": "Shipping & Delivery",
+      "question": "How are severe weather or holiday shipping delays handled?",
+      "answer": "During major winter storms, natural disasters, or peak holiday volume (Black Friday/Cyber Monday), carrier delivery guarantees may experience 1-2 day delays. We publish active carrier transit advisories at the top of our tracking portal.",
+      "keywords": [
+        "are",
+        "severe",
+        "weather",
+        "holiday",
+        "shipping",
+        "delays",
+        "handled",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How long does shipping take?",
+        "Delivery time and cost",
+        "When will my package arrive?"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: How are severe weather or holiday shipping delays handled?\nAnswer: During major winter storms, natural disasters, or peak holiday volume (Black Friday/Cyber Monday), carrier delivery guarantees may experience 1-2 day delays. We publish active carrier transit advisories at the top of our tracking portal.\nKeywords: are, severe, weather, holiday, shipping, delays, handled, delivery"
+    },
+    {
+      "id": "FAQ-018",
+      "category": "Shipping & Delivery",
+      "question": "Are shipping fees refunded if I return my order?",
+      "answer": "Standard and expedited shipping fees paid at checkout are non-refundable unless the return is due to an error on our part (such as a defective product, damaged shipment, or incorrect item sent).",
+      "keywords": [
+        "are",
+        "shipping",
+        "fees",
+        "refunded",
+        "return",
+        "order",
+        "delivery"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Shipping & Delivery\nQuestion: Are shipping fees refunded if I return my order?\nAnswer: Standard and expedited shipping fees paid at checkout are non-refundable unless the return is due to an error on our part (such as a defective product, damaged shipment, or incorrect item sent).\nKeywords: are, shipping, fees, refunded, return, order, delivery"
+    },
+    {
+      "id": "FAQ-019",
+      "category": "Returns & Refunds",
+      "question": "What is your standard return policy window?",
+      "answer": "We offer a 30-day return policy. You may return any eligible item within 30 days of the delivery date for a full refund to your original payment method or for store credit. Items must be unworn, unwashed, and in their original packaging with all original product tags attached.",
+      "keywords": [
+        "standard",
+        "return",
+        "policy",
+        "window",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: What is your standard return policy window?\nAnswer: We offer a 30-day return policy. You may return any eligible item within 30 days of the delivery date for a full refund to your original payment method or for store credit. Items must be unworn, unwashed, and in their original packaging with all original product tags attached.\nKeywords: standard, return, policy, window, returns, refunds"
+    },
+    {
+      "id": "FAQ-020",
+      "category": "Returns & Refunds",
+      "question": "How do I initiate a return or exchange online?",
+      "answer": "To start a return, visit our online Returns Portal at www.example.com/returns, enter your Order ID and zip code/email, select the items you wish to return, choose your preferred refund method (original payment or store credit), and print your prepaid return shipping label.",
+      "keywords": [
+        "initiate",
+        "return",
+        "exchange",
+        "online",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: How do I initiate a return or exchange online?\nAnswer: To start a return, visit our online Returns Portal at www.example.com/returns, enter your Order ID and zip code/email, select the items you wish to return, choose your preferred refund method (original payment or store credit), and print your prepaid return shipping label.\nKeywords: initiate, return, exchange, online, returns, refunds"
+    },
+    {
+      "id": "FAQ-021",
+      "category": "Returns & Refunds",
+      "question": "Are return shipping labels free or is there a deduction?",
+      "answer": "Return shipping is 100% FREE for all Gold and VIP loyalty tier members, as well as for any returns caused by product defects or fulfillment errors. For standard returns, a flat $5.99 return shipping fee is deducted from your total refund amount to cover return postage.",
+      "keywords": [
+        "are",
+        "return",
+        "shipping",
+        "labels",
+        "free",
+        "deduction",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Are return shipping labels free or is there a deduction?\nAnswer: Return shipping is 100% FREE for all Gold and VIP loyalty tier members, as well as for any returns caused by product defects or fulfillment errors. For standard returns, a flat $5.99 return shipping fee is deducted from your total refund amount to cover return postage.\nKeywords: are, return, shipping, labels, free, deduction, returns, refunds"
+    },
+    {
+      "id": "FAQ-022",
+      "category": "Returns & Refunds",
+      "question": "Can I exchange an item for a different size or color?",
+      "answer": "Yes! Direct exchanges for a different size or color of the same product are completely FREE with zero restocking or return shipping fees. When using the Returns Portal, simply choose 'Exchange for different size/color', and your replacement will be dispatched as soon as the carrier scans your return drop-off.",
+      "keywords": [
+        "exchange",
+        "item",
+        "different",
+        "size",
+        "color",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I exchange an item for a different size or color?\nAnswer: Yes! Direct exchanges for a different size or color of the same product are completely FREE with zero restocking or return shipping fees. When using the Returns Portal, simply choose 'Exchange for different size/color', and your replacement will be dispatched as soon as the carrier scans your return drop-off.\nKeywords: exchange, item, different, size, color, returns, refunds"
+    },
+    {
+      "id": "FAQ-023",
+      "category": "Returns & Refunds",
+      "question": "How long does it take to receive my refund after returning an item?",
+      "answer": "Once our fulfillment warehouse receives and inspects your returned package (usually within 2-3 business days of arrival), your refund will be issued. It typically takes 3 to 5 business days for the funds to reflect on your credit card or bank account statement. Refunds chosen as store credit are available instantly.",
+      "keywords": [
+        "long",
+        "take",
+        "receive",
+        "refund",
+        "after",
+        "returning",
+        "item",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: How long does it take to receive my refund after returning an item?\nAnswer: Once our fulfillment warehouse receives and inspects your returned package (usually within 2-3 business days of arrival), your refund will be issued. It typically takes 3 to 5 business days for the funds to reflect on your credit card or bank account statement. Refunds chosen as store credit are available instantly.\nKeywords: long, take, receive, refund, after, returning, item, returns, refunds"
+    },
+    {
+      "id": "FAQ-024",
+      "category": "Returns & Refunds",
+      "question": "Can I return items bought on sale or during clearance promotions?",
+      "answer": "Items purchased during standard sales or with discount promo codes are fully eligible for return within 30 days. However, items explicitly marked as 'Final Sale' or 'Clearance' (discounted by 50% or more) are non-refundable and cannot be returned or exchanged.",
+      "keywords": [
+        "return",
+        "items",
+        "bought",
+        "sale",
+        "clearance",
+        "promotions",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I return items bought on sale or during clearance promotions?\nAnswer: Items purchased during standard sales or with discount promo codes are fully eligible for return within 30 days. However, items explicitly marked as 'Final Sale' or 'Clearance' (discounted by 50% or more) are non-refundable and cannot be returned or exchanged.\nKeywords: return, items, bought, sale, clearance, promotions, returns, refunds"
+    },
+    {
+      "id": "FAQ-025",
+      "category": "Returns & Refunds",
+      "question": "I received a defective, damaged, or broken item. What should I do?",
+      "answer": "We sincerely apologize for the inconvenience! Please notify us within 7 days of delivery by visiting the Returns Portal or messaging our support team. Upload a quick photo of the defect, and we will immediately ship a brand-new replacement at no charge - no need to wait for the defective item to reach our warehouse.",
+      "keywords": [
+        "received",
+        "defective",
+        "damaged",
+        "broken",
+        "item",
+        "should",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: I received a defective, damaged, or broken item. What should I do?\nAnswer: We sincerely apologize for the inconvenience! Please notify us within 7 days of delivery by visiting the Returns Portal or messaging our support team. Upload a quick photo of the defect, and we will immediately ship a brand-new replacement at no charge - no need to wait for the defective item to reach our warehouse.\nKeywords: received, defective, damaged, broken, item, should, returns, refunds"
+    },
+    {
+      "id": "FAQ-026",
+      "category": "Returns & Refunds",
+      "question": "I received the wrong item or wrong size. How do you resolve this?",
+      "answer": "If you received an incorrect item, report it through the Returns Portal under 'Incorrect Item Received'. We will immediately send you the correct item via Express Shipping and provide a prepaid return label to return the incorrect product.",
+      "keywords": [
+        "received",
+        "wrong",
+        "item",
+        "size",
+        "you",
+        "resolve",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: I received the wrong item or wrong size. How do you resolve this?\nAnswer: If you received an incorrect item, report it through the Returns Portal under 'Incorrect Item Received'. We will immediately send you the correct item via Express Shipping and provide a prepaid return label to return the incorrect product.\nKeywords: received, wrong, item, size, you, resolve, returns, refunds"
+    },
+    {
+      "id": "FAQ-027",
+      "category": "Returns & Refunds",
+      "question": "Can I cancel my order before it ships?",
+      "answer": "Orders can be self-canceled within 30 minutes of placement directly from your Order Confirmation page or Account dashboard. After 30 minutes, orders enter our automated fulfillment queue and cannot be canceled, but you can return the parcel for free upon delivery.",
+      "keywords": [
+        "cancel",
+        "order",
+        "before",
+        "ships",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I cancel my order before it ships?\nAnswer: Orders can be self-canceled within 30 minutes of placement directly from your Order Confirmation page or Account dashboard. After 30 minutes, orders enter our automated fulfillment queue and cannot be canceled, but you can return the parcel for free upon delivery.\nKeywords: cancel, order, before, ships, returns, refunds"
+    },
+    {
+      "id": "FAQ-028",
+      "category": "Returns & Refunds",
+      "question": "Can I cancel an individual item from a multi-item order?",
+      "answer": "Yes, if your order is still in 'Processing' status before warehouse pick-and-pack begins, you can contact customer support to remove an individual item while keeping the rest of the order active.",
+      "keywords": [
+        "cancel",
+        "individual",
+        "item",
+        "multi-item",
+        "order",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I cancel an individual item from a multi-item order?\nAnswer: Yes, if your order is still in 'Processing' status before warehouse pick-and-pack begins, you can contact customer support to remove an individual item while keeping the rest of the order active.\nKeywords: cancel, individual, item, multi-item, order, returns, refunds"
+    },
+    {
+      "id": "FAQ-029",
+      "category": "Returns & Refunds",
+      "question": "Can I return a gift without notifying the person who purchased it for me?",
+      "answer": "Yes! On our Returns Portal, select the 'Returning a Gift' option and enter the Order ID and recipient zip code. You will receive store credit in the form of a digital gift card sent directly to your email, with no notification sent to the original gift giver.",
+      "keywords": [
+        "return",
+        "gift",
+        "without",
+        "notifying",
+        "person",
+        "who",
+        "purchased",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I return a gift without notifying the person who purchased it for me?\nAnswer: Yes! On our Returns Portal, select the 'Returning a Gift' option and enter the Order ID and recipient zip code. You will receive store credit in the form of a digital gift card sent directly to your email, with no notification sent to the original gift giver.\nKeywords: return, gift, without, notifying, person, who, purchased, returns, refunds"
+    },
+    {
+      "id": "FAQ-030",
+      "category": "Returns & Refunds",
+      "question": "What items are non-returnable and exempt from returns?",
+      "answer": "For hygiene and health safety reasons, the following items cannot be returned: opened intimate apparel and swimwear (if hygienic liner is removed), personalized/custom monogrammed goods, pierced earrings, face masks, and digital gift cards.",
+      "keywords": [
+        "items",
+        "are",
+        "non-returnable",
+        "exempt",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: What items are non-returnable and exempt from returns?\nAnswer: For hygiene and health safety reasons, the following items cannot be returned: opened intimate apparel and swimwear (if hygienic liner is removed), personalized/custom monogrammed goods, pierced earrings, face masks, and digital gift cards.\nKeywords: items, are, non-returnable, exempt, returns, refunds"
+    },
+    {
+      "id": "FAQ-031",
+      "category": "Returns & Refunds",
+      "question": "What happens if I try to return an item after the 30-day window?",
+      "answer": "Returns initiated between 31 and 45 days after delivery are eligible for store credit at the item's current selling price. We cannot accept return requests after 45 days.",
+      "keywords": [
+        "happens",
+        "try",
+        "return",
+        "item",
+        "after",
+        "30-day",
+        "window",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: What happens if I try to return an item after the 30-day window?\nAnswer: Returns initiated between 31 and 45 days after delivery are eligible for store credit at the item's current selling price. We cannot accept return requests after 45 days.\nKeywords: happens, try, return, item, after, 30-day, window, returns, refunds"
+    },
+    {
+      "id": "FAQ-032",
+      "category": "Returns & Refunds",
+      "question": "Can I get an extra bonus if I choose store credit instead of a bank refund?",
+      "answer": "Yes! When returning eligible items, if you choose 'Instant Store Credit' instead of a bank card refund, we add an extra +10% bonus credit to your store gift balance instantly.",
+      "keywords": [
+        "get",
+        "extra",
+        "bonus",
+        "choose",
+        "store",
+        "credit",
+        "instead",
+        "bank",
+        "refund",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I get an extra bonus if I choose store credit instead of a bank refund?\nAnswer: Yes! When returning eligible items, if you choose 'Instant Store Credit' instead of a bank card refund, we add an extra +10% bonus credit to your store gift balance instantly.\nKeywords: get, extra, bonus, choose, store, credit, instead, bank, refund, returns, refunds"
+    },
+    {
+      "id": "FAQ-033",
+      "category": "Returns & Refunds",
+      "question": "What is the warranty period for clothing and accessories?",
+      "answer": "All our apparel and accessories are backed by a 1-Year Limited Manufacturer Warranty covering material defects, zipper failures, and seam tearing under normal wear conditions. Contact support with photos to submit a warranty claim.",
+      "keywords": [
+        "warranty",
+        "period",
+        "clothing",
+        "accessories",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: What is the warranty period for clothing and accessories?\nAnswer: All our apparel and accessories are backed by a 1-Year Limited Manufacturer Warranty covering material defects, zipper failures, and seam tearing under normal wear conditions. Contact support with photos to submit a warranty claim.\nKeywords: warranty, period, clothing, accessories, returns, refunds"
+    },
+    {
+      "id": "FAQ-034",
+      "category": "Returns & Refunds",
+      "question": "Can I drop off my return in person at a drop-off partner location?",
+      "answer": "Yes! You can drop off your return box at any of our 5,000+ partner locations (including FedEx Office, Walgreens, and Happy Returns bars). No cardboard box or printed label is required at Happy Returns bars - just show your QR code.",
+      "keywords": [
+        "drop",
+        "return",
+        "person",
+        "drop-off",
+        "partner",
+        "location",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Can I drop off my return in person at a drop-off partner location?\nAnswer: Yes! You can drop off your return box at any of our 5,000+ partner locations (including FedEx Office, Walgreens, and Happy Returns bars). No cardboard box or printed label is required at Happy Returns bars - just show your QR code.\nKeywords: drop, return, person, drop-off, partner, location, returns, refunds"
+    },
+    {
+      "id": "FAQ-035",
+      "category": "Returns & Refunds",
+      "question": "How are refunds calculated if I return part of a 'Buy One, Get One' bundle?",
+      "answer": "When returning an item purchased as part of a promotional bundle (e.g., 'Buy One Get One 50% Off' or 'Buy 2 Get 1 Free'), the discount is prorated across all qualifying items. Your refund will reflect the discounted price of the returned item.",
+      "keywords": [
+        "are",
+        "refunds",
+        "calculated",
+        "return",
+        "part",
+        "buy",
+        "one",
+        "get",
+        "bundle",
+        "returns"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: How are refunds calculated if I return part of a 'Buy One, Get One' bundle?\nAnswer: When returning an item purchased as part of a promotional bundle (e.g., 'Buy One Get One 50% Off' or 'Buy 2 Get 1 Free'), the discount is prorated across all qualifying items. Your refund will reflect the discounted price of the returned item.\nKeywords: are, refunds, calculated, return, part, buy, one, get, bundle, returns"
+    },
+    {
+      "id": "FAQ-036",
+      "category": "Returns & Refunds",
+      "question": "Where does my refund go if my original credit card is expired or closed?",
+      "answer": "Financial regulations require us to issue refunds to the original payment method. If your card account has closed, your bank will automatically transfer the funds to your new card or issue a paper check. Alternatively, you may choose Instant Store Credit before we initiate the refund.",
+      "keywords": [
+        "refund",
+        "original",
+        "credit",
+        "card",
+        "expired",
+        "closed",
+        "returns",
+        "refunds"
+      ],
+      "synthetic_queries": [
+        "How do I return this item?",
+        "Return policy window",
+        "Send back a product"
+      ],
+      "search_document": "Category: Returns & Refunds\nQuestion: Where does my refund go if my original credit card is expired or closed?\nAnswer: Financial regulations require us to issue refunds to the original payment method. If your card account has closed, your bank will automatically transfer the funds to your new card or issue a paper check. Alternatively, you may choose Instant Store Credit before we initiate the refund.\nKeywords: refund, original, credit, card, expired, closed, returns, refunds"
+    },
+    {
+      "id": "FAQ-037",
+      "category": "Payments & Billing",
+      "question": "What payment methods do you accept online?",
+      "answer": "We accept all major credit and debit cards (Visa, MasterCard, American Express, Discover, JCB), PayPal, Apple Pay, Google Pay, Shop Pay, and digital Gift Cards.",
+      "keywords": [
+        "payment",
+        "methods",
+        "you",
+        "accept",
+        "online",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: What payment methods do you accept online?\nAnswer: We accept all major credit and debit cards (Visa, MasterCard, American Express, Discover, JCB), PayPal, Apple Pay, Google Pay, Shop Pay, and digital Gift Cards.\nKeywords: payment, methods, you, accept, online, payments, billing"
+    },
+    {
+      "id": "FAQ-038",
+      "category": "Payments & Billing",
+      "question": "Why was my credit card payment declined at checkout?",
+      "answer": "Credit card declines usually happen due to: 1) Incorrect billing zip code or CVV security code, 2) Bank fraud protection filters on large transactions, or 3) Insufficient funds. Please double-check your billing details, try an alternate payment method like PayPal, or contact your issuing bank to authorize the charge.",
+      "keywords": [
+        "was",
+        "credit",
+        "card",
+        "payment",
+        "declined",
+        "checkout",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Why was my credit card payment declined at checkout?\nAnswer: Credit card declines usually happen due to: 1) Incorrect billing zip code or CVV security code, 2) Bank fraud protection filters on large transactions, or 3) Insufficient funds. Please double-check your billing details, try an alternate payment method like PayPal, or contact your issuing bank to authorize the charge.\nKeywords: was, credit, card, payment, declined, checkout, payments, billing"
+    },
+    {
+      "id": "FAQ-039",
+      "category": "Payments & Billing",
+      "question": "Do you offer 'Buy Now, Pay Later' (BNPL) installment payment plans?",
+      "answer": "Yes, we partner with Klarna, Afterpay, and Affirm. You can split your purchase into 4 equal, interest-free installments paid bi-weekly, or choose monthly financing for larger purchases with zero impact on your credit score during initial checkout eligibility check.",
+      "keywords": [
+        "you",
+        "offer",
+        "buy",
+        "now",
+        "pay",
+        "later",
+        "bnpl",
+        "installment",
+        "payment",
+        "plans",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Do you offer 'Buy Now, Pay Later' (BNPL) installment payment plans?\nAnswer: Yes, we partner with Klarna, Afterpay, and Affirm. You can split your purchase into 4 equal, interest-free installments paid bi-weekly, or choose monthly financing for larger purchases with zero impact on your credit score during initial checkout eligibility check.\nKeywords: you, offer, buy, now, pay, later, bnpl, installment, payment, plans, payments, billing"
+    },
+    {
+      "id": "FAQ-040",
+      "category": "Payments & Billing",
+      "question": "How do I apply a promo code or discount voucher?",
+      "answer": "During checkout, locate the 'Promo Code or Gift Card' text field in your order summary sidebar, enter your code, and click 'Apply'. The discounted amount will immediately reflect in your subtotal before you confirm payment.",
+      "keywords": [
+        "apply",
+        "promo",
+        "code",
+        "discount",
+        "voucher",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: How do I apply a promo code or discount voucher?\nAnswer: During checkout, locate the 'Promo Code or Gift Card' text field in your order summary sidebar, enter your code, and click 'Apply'. The discounted amount will immediately reflect in your subtotal before you confirm payment.\nKeywords: apply, promo, code, discount, voucher, payments, billing"
+    },
+    {
+      "id": "FAQ-041",
+      "category": "Payments & Billing",
+      "question": "Can I combine multiple promo codes or combine a coupon with a gift card?",
+      "answer": "You can combine one promotional discount code with multiple store gift cards on a single order. However, system rules allow only one promotional coupon code per transaction (codes cannot be stacked together).",
+      "keywords": [
+        "combine",
+        "multiple",
+        "promo",
+        "codes",
+        "coupon",
+        "with",
+        "gift",
+        "card",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Can I combine multiple promo codes or combine a coupon with a gift card?\nAnswer: You can combine one promotional discount code with multiple store gift cards on a single order. However, system rules allow only one promotional coupon code per transaction (codes cannot be stacked together).\nKeywords: combine, multiple, promo, codes, coupon, with, gift, card, payments, billing"
+    },
+    {
+      "id": "FAQ-042",
+      "category": "Payments & Billing",
+      "question": "Do you offer student, military, or first-responder discounts?",
+      "answer": "Yes! We offer an exclusive 15% discount for verified college students, active/retired military personnel, healthcare workers, and first responders. You can verify your status in under 60 seconds via the ID.me button on our checkout page.",
+      "keywords": [
+        "you",
+        "offer",
+        "student",
+        "military",
+        "first-responder",
+        "discounts",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Do you offer student, military, or first-responder discounts?\nAnswer: Yes! We offer an exclusive 15% discount for verified college students, active/retired military personnel, healthcare workers, and first responders. You can verify your status in under 60 seconds via the ID.me button on our checkout page.\nKeywords: you, offer, student, military, first-responder, discounts, payments, billing"
+    },
+    {
+      "id": "FAQ-043",
+      "category": "Payments & Billing",
+      "question": "Is there a discount for first-time buyers?",
+      "answer": "Yes! New customers receive a 10% discount on their first order when subscribing to our newsletter. Your unique discount code will be emailed immediately upon signup.",
+      "keywords": [
+        "discount",
+        "first-time",
+        "buyers",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Is there a discount for first-time buyers?\nAnswer: Yes! New customers receive a 10% discount on their first order when subscribing to our newsletter. Your unique discount code will be emailed immediately upon signup.\nKeywords: discount, first-time, buyers, payments, billing"
+    },
+    {
+      "id": "FAQ-044",
+      "category": "Payments & Billing",
+      "question": "Do you offer a Price Match Guarantee?",
+      "answer": "Yes. If an identical, brand-new item is sold for a lower price by an authorized retail competitor within 14 days of your purchase date, contact our support team with a link to the competitor's listing, and we will refund the difference.",
+      "keywords": [
+        "you",
+        "offer",
+        "price",
+        "match",
+        "guarantee",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Do you offer a Price Match Guarantee?\nAnswer: Yes. If an identical, brand-new item is sold for a lower price by an authorized retail competitor within 14 days of your purchase date, contact our support team with a link to the competitor's listing, and we will refund the difference.\nKeywords: you, offer, price, match, guarantee, payments, billing"
+    },
+    {
+      "id": "FAQ-045",
+      "category": "Payments & Billing",
+      "question": "How do digital gift cards work and do they expire?",
+      "answer": "Our digital gift cards are delivered via email immediately after purchase and contain instructions to redeem them at checkout. Our gift cards never expire and carry zero maintenance or inactivity fees.",
+      "keywords": [
+        "digital",
+        "gift",
+        "cards",
+        "work",
+        "they",
+        "expire",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: How do digital gift cards work and do they expire?\nAnswer: Our digital gift cards are delivered via email immediately after purchase and contain instructions to redeem them at checkout. Our gift cards never expire and carry zero maintenance or inactivity fees.\nKeywords: digital, gift, cards, work, they, expire, payments, billing"
+    },
+    {
+      "id": "FAQ-046",
+      "category": "Payments & Billing",
+      "question": "How is sales tax calculated on my order?",
+      "answer": "Sales tax is calculated automatically at checkout based on applicable state and local tax regulations for your designated shipping destination address.",
+      "keywords": [
+        "sales",
+        "tax",
+        "calculated",
+        "order",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: How is sales tax calculated on my order?\nAnswer: Sales tax is calculated automatically at checkout based on applicable state and local tax regulations for your designated shipping destination address.\nKeywords: sales, tax, calculated, order, payments, billing"
+    },
+    {
+      "id": "FAQ-047",
+      "category": "Payments & Billing",
+      "question": "Where can I download an official invoice or receipt for my purchase?",
+      "answer": "Official PDF invoices and tax receipts are automatically attached to your order confirmation email. You can also view and download invoices anytime by logging into your account and clicking 'Download Invoice' under order details.",
+      "keywords": [
+        "download",
+        "official",
+        "invoice",
+        "receipt",
+        "purchase",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Where can I download an official invoice or receipt for my purchase?\nAnswer: Official PDF invoices and tax receipts are automatically attached to your order confirmation email. You can also view and download invoices anytime by logging into your account and clicking 'Download Invoice' under order details.\nKeywords: download, official, invoice, receipt, purchase, payments, billing"
+    },
+    {
+      "id": "FAQ-048",
+      "category": "Payments & Billing",
+      "question": "Are there foreign transaction fees on international cards?",
+      "answer": "All checkout prices are processed in USD unless local currency selection is enabled at checkout. Your bank or credit card provider may apply a standard 1-3% foreign currency conversion fee depending on your card agreement.",
+      "keywords": [
+        "are",
+        "foreign",
+        "transaction",
+        "fees",
+        "international",
+        "cards",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Are there foreign transaction fees on international cards?\nAnswer: All checkout prices are processed in USD unless local currency selection is enabled at checkout. Your bank or credit card provider may apply a standard 1-3% foreign currency conversion fee depending on your card agreement.\nKeywords: are, foreign, transaction, fees, international, cards, payments, billing"
+    },
+    {
+      "id": "FAQ-049",
+      "category": "Payments & Billing",
+      "question": "Is my credit card data and personal payment information secure?",
+      "answer": "Absolutely. We are fully PCI-DSS Level 1 Compliant. All transactions are encrypted with 256-bit SSL encryption. We never store your full credit card number or CVV code on our servers.",
+      "keywords": [
+        "credit",
+        "card",
+        "data",
+        "personal",
+        "payment",
+        "information",
+        "secure",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: Is my credit card data and personal payment information secure?\nAnswer: Absolutely. We are fully PCI-DSS Level 1 Compliant. All transactions are encrypted with 256-bit SSL encryption. We never store your full credit card number or CVV code on our servers.\nKeywords: credit, card, data, personal, payment, information, secure, payments, billing"
+    },
+    {
+      "id": "FAQ-050",
+      "category": "Payments & Billing",
+      "question": "When is my credit card charged for pre-order or backordered items?",
+      "answer": "When placing a pre-order, a temporary pre-authorization hold is placed on your payment method. The actual charge is only finalized and posted when the item physically ships from our warehouse.",
+      "keywords": [
+        "credit",
+        "card",
+        "charged",
+        "pre-order",
+        "backordered",
+        "items",
+        "payments",
+        "billing"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Payments & Billing\nQuestion: When is my credit card charged for pre-order or backordered items?\nAnswer: When placing a pre-order, a temporary pre-authorization hold is placed on your payment method. The actual charge is only finalized and posted when the item physically ships from our warehouse.\nKeywords: credit, card, charged, pre-order, backordered, items, payments, billing"
+    },
+    {
+      "id": "FAQ-051",
+      "category": "Product Info & Sizing",
+      "question": "How do I find the correct size and fit for clothing?",
+      "answer": "Every product page includes a 'Size & Fit Guide' link next to the size selector with detailed measurement charts (chest, waist, hip, inseam in both inches and cm) as well as model dimensions and fit indicators (e.g., Slim, Regular, Relaxed).",
+      "keywords": [
+        "find",
+        "correct",
+        "size",
+        "fit",
+        "clothing",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Size guide and measurements",
+        "How does this clothing fit?",
+        "Sizing chart"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How do I find the correct size and fit for clothing?\nAnswer: Every product page includes a 'Size & Fit Guide' link next to the size selector with detailed measurement charts (chest, waist, hip, inseam in both inches and cm) as well as model dimensions and fit indicators (e.g., Slim, Regular, Relaxed).\nKeywords: find, correct, size, fit, clothing, product, info, sizing"
+    },
+    {
+      "id": "FAQ-052",
+      "category": "Product Info & Sizing",
+      "question": "Do your clothes fit true to size or run small/large?",
+      "answer": "Most of our apparel is designed with a true-to-size standard fit. If a specific garment runs slightly small or oversized, we highlight this prominently under the 'Fit & Fabric' section on the product page.",
+      "keywords": [
+        "clothes",
+        "fit",
+        "true",
+        "size",
+        "run",
+        "small",
+        "large",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Size guide and measurements",
+        "How does this clothing fit?",
+        "Sizing chart"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Do your clothes fit true to size or run small/large?\nAnswer: Most of our apparel is designed with a true-to-size standard fit. If a specific garment runs slightly small or oversized, we highlight this prominently under the 'Fit & Fabric' section on the product page.\nKeywords: clothes, fit, true, size, run, small, large, product, info, sizing"
+    },
+    {
+      "id": "FAQ-053",
+      "category": "Product Info & Sizing",
+      "question": "Can I change the size or color of an item after ordering?",
+      "answer": "If your order has not entered warehouse fulfillment (within 30-45 minutes of purchase), contact support immediately and we can adjust the item variant. If already packed, you can exchange it for free upon delivery.",
+      "keywords": [
+        "change",
+        "size",
+        "color",
+        "item",
+        "after",
+        "ordering",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Size guide and measurements",
+        "How does this clothing fit?",
+        "Sizing chart"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Can I change the size or color of an item after ordering?\nAnswer: If your order has not entered warehouse fulfillment (within 30-45 minutes of purchase), contact support immediately and we can adjust the item variant. If already packed, you can exchange it for free upon delivery.\nKeywords: change, size, color, item, after, ordering, product, info, sizing"
+    },
+    {
+      "id": "FAQ-054",
+      "category": "Product Info & Sizing",
+      "question": "How can I get notified when an out-of-stock item is restocked?",
+      "answer": "If your desired size or color is sold out, click the 'Notify Me When Available' button on the product page and enter your email address or mobile number. You will receive an alert the moment inventory is replenished.",
+      "keywords": [
+        "get",
+        "notified",
+        "out-of-stock",
+        "item",
+        "restocked",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding How can I get notified when an out-of-stock item is restocked?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How can I get notified when an out-of-stock item is restocked?\nAnswer: If your desired size or color is sold out, click the 'Notify Me When Available' button on the product page and enter your email address or mobile number. You will receive an alert the moment inventory is replenished.\nKeywords: get, notified, out-of-stock, item, restocked, product, info, sizing"
+    },
+    {
+      "id": "FAQ-055",
+      "category": "Product Info & Sizing",
+      "question": "Where are your fabrics sourced and are they eco-friendly?",
+      "answer": "We prioritize sustainable, ethical materials. Over 80% of our collection uses GOTS-certified organic cotton, recycled polyester (rPET), and ethically sourced Tencel modal fibers produced in certified fair-trade facilities.",
+      "keywords": [
+        "are",
+        "fabrics",
+        "sourced",
+        "they",
+        "eco-friendly",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding Where are your fabrics sourced and are they eco-friendly?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Where are your fabrics sourced and are they eco-friendly?\nAnswer: We prioritize sustainable, ethical materials. Over 80% of our collection uses GOTS-certified organic cotton, recycled polyester (rPET), and ethically sourced Tencel modal fibers produced in certified fair-trade facilities.\nKeywords: are, fabrics, sourced, they, eco-friendly, product, info, sizing"
+    },
+    {
+      "id": "FAQ-056",
+      "category": "Product Info & Sizing",
+      "question": "How should I wash and care for my garments to prevent shrinking?",
+      "answer": "To preserve fabric quality and color vibrancy, we recommend machine washing cold on a gentle cycle with like colors, using mild eco-friendly detergent, and air drying flat or tumble drying on low heat.",
+      "keywords": [
+        "should",
+        "wash",
+        "care",
+        "garments",
+        "prevent",
+        "shrinking",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding How should I wash and care for my garments to prevent shrinking?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How should I wash and care for my garments to prevent shrinking?\nAnswer: To preserve fabric quality and color vibrancy, we recommend machine washing cold on a gentle cycle with like colors, using mild eco-friendly detergent, and air drying flat or tumble drying on low heat.\nKeywords: should, wash, care, garments, prevent, shrinking, product, info, sizing"
+    },
+    {
+      "id": "FAQ-057",
+      "category": "Product Info & Sizing",
+      "question": "Are your clothing dyes and fabrics hypoallergenic?",
+      "answer": "Yes, all our fabrics undergo OEKO-TEX Standard 100 testing to ensure they are free from harmful chemicals, heavy metals, toxic dyes, and irritants, making them safe for sensitive skin.",
+      "keywords": [
+        "are",
+        "clothing",
+        "dyes",
+        "fabrics",
+        "hypoallergenic",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding Are your clothing dyes and fabrics hypoallergenic?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Are your clothing dyes and fabrics hypoallergenic?\nAnswer: Yes, all our fabrics undergo OEKO-TEX Standard 100 testing to ensure they are free from harmful chemicals, heavy metals, toxic dyes, and irritants, making them safe for sensitive skin.\nKeywords: are, clothing, dyes, fabrics, hypoallergenic, product, info, sizing"
+    },
+    {
+      "id": "FAQ-058",
+      "category": "Product Info & Sizing",
+      "question": "How do pre-orders work and when will my pre-ordered item ship?",
+      "answer": "Pre-ordering allows you to reserve high-demand upcoming releases before they sell out. The estimated ship date is clearly displayed on the product page and in your confirmation email.",
+      "keywords": [
+        "pre-orders",
+        "work",
+        "pre-ordered",
+        "item",
+        "ship",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding How do pre-orders work and when will my pre-ordered item ship?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How do pre-orders work and when will my pre-ordered item ship?\nAnswer: Pre-ordering allows you to reserve high-demand upcoming releases before they sell out. The estimated ship date is clearly displayed on the product page and in your confirmation email.\nKeywords: pre-orders, work, pre-ordered, item, ship, product, info, sizing"
+    },
+    {
+      "id": "FAQ-059",
+      "category": "Product Info & Sizing",
+      "question": "How can I verify that the product I received is 100% authentic?",
+      "answer": "Every garment produced includes an internal holographic authenticity tag with a unique serial QR code that can be scanned using your smartphone camera to verify manufacturing provenance.",
+      "keywords": [
+        "verify",
+        "product",
+        "received",
+        "100",
+        "authentic",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding How can I verify that the product I received is 100% authentic?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How can I verify that the product I received is 100% authentic?\nAnswer: Every garment produced includes an internal holographic authenticity tag with a unique serial QR code that can be scanned using your smartphone camera to verify manufacturing provenance.\nKeywords: verify, product, received, 100, authentic, info, sizing"
+    },
+    {
+      "id": "FAQ-060",
+      "category": "Product Info & Sizing",
+      "question": "Do you offer wholesale, bulk corporate orders, or custom team apparel?",
+      "answer": "Yes! For wholesale inquiries or corporate team orders of 25 units or more, we offer tiered volume discounts. Please submit a request via our Corporate Sales portal at wholesale@example.com.",
+      "keywords": [
+        "you",
+        "offer",
+        "wholesale",
+        "bulk",
+        "corporate",
+        "orders",
+        "custom",
+        "team",
+        "apparel",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding Do you offer wholesale, bulk corporate orders, or custom team apparel?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Do you offer wholesale, bulk corporate orders, or custom team apparel?\nAnswer: Yes! For wholesale inquiries or corporate team orders of 25 units or more, we offer tiered volume discounts. Please submit a request via our Corporate Sales portal at wholesale@example.com.\nKeywords: you, offer, wholesale, bulk, corporate, orders, custom, team, apparel, product, info, sizing"
+    },
+    {
+      "id": "FAQ-061",
+      "category": "Product Info & Sizing",
+      "question": "How do I submit or edit a product review?",
+      "answer": "Approximately 7 days after your order is delivered, you will receive a verified review invitation email. You can also visit the product page, scroll to 'Customer Reviews', and click 'Write a Review' to share your feedback and photos.",
+      "keywords": [
+        "submit",
+        "edit",
+        "product",
+        "review",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding How do I submit or edit a product review?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: How do I submit or edit a product review?\nAnswer: Approximately 7 days after your order is delivered, you will receive a verified review invitation email. You can also visit the product page, scroll to 'Customer Reviews', and click 'Write a Review' to share your feedback and photos.\nKeywords: submit, edit, product, review, info, sizing"
+    },
+    {
+      "id": "FAQ-062",
+      "category": "Product Info & Sizing",
+      "question": "Are your shoes and accessories covered by warranty?",
+      "answer": "Yes, all footwear and leather accessories carry a 6-month warranty against sole separation, hardware failure, or stitching defects under standard usage conditions.",
+      "keywords": [
+        "are",
+        "shoes",
+        "accessories",
+        "covered",
+        "warranty",
+        "product",
+        "info",
+        "sizing"
+      ],
+      "synthetic_queries": [
+        "Tell me about product info & sizing",
+        "Question regarding Are your shoes and accessories covered by warranty?"
+      ],
+      "search_document": "Category: Product Info & Sizing\nQuestion: Are your shoes and accessories covered by warranty?\nAnswer: Yes, all footwear and leather accessories carry a 6-month warranty against sole separation, hardware failure, or stitching defects under standard usage conditions.\nKeywords: are, shoes, accessories, covered, warranty, product, info, sizing"
+    },
+    {
+      "id": "FAQ-063",
+      "category": "Account & Security",
+      "question": "How do I create an account and what are the benefits?",
+      "answer": "Click 'Sign Up' in the upper navigation bar, enter your name, email, and a secure password. Creating an account gives you express checkout, real-time order tracking, access to our rewards loyalty program, and easy one-click returns.",
+      "keywords": [
+        "create",
+        "account",
+        "are",
+        "benefits",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding How do I create an account and what are the benefits?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How do I create an account and what are the benefits?\nAnswer: Click 'Sign Up' in the upper navigation bar, enter your name, email, and a secure password. Creating an account gives you express checkout, real-time order tracking, access to our rewards loyalty program, and easy one-click returns.\nKeywords: create, account, are, benefits, security"
+    },
+    {
+      "id": "FAQ-064",
+      "category": "Account & Security",
+      "question": "I forgot my account password. How can I reset it?",
+      "answer": "Click 'Login' $ o$ 'Forgot Password', enter your registered email address, and click 'Send Reset Link'. You will receive a password reset link valid for 30 minutes. If you do not see it, check your spam/junk folder.",
+      "keywords": [
+        "forgot",
+        "account",
+        "password",
+        "reset",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Forgot password reset",
+        "Change account password",
+        "Cannot login to account"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: I forgot my account password. How can I reset it?\nAnswer: Click 'Login' $ o$ 'Forgot Password', enter your registered email address, and click 'Send Reset Link'. You will receive a password reset link valid for 30 minutes. If you do not see it, check your spam/junk folder.\nKeywords: forgot, account, password, reset, security"
+    },
+    {
+      "id": "FAQ-065",
+      "category": "Account & Security",
+      "question": "How do I update my account email, phone number, or delivery addresses?",
+      "answer": "Log in to your account, navigate to 'Account Settings' $ o$ 'Address Book & Profile', and edit your saved information. Changes will take effect on all future orders immediately.",
+      "keywords": [
+        "update",
+        "account",
+        "email",
+        "phone",
+        "number",
+        "delivery",
+        "addresses",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding How do I update my account email, phone number, or delivery addresses?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How do I update my account email, phone number, or delivery addresses?\nAnswer: Log in to your account, navigate to 'Account Settings' $ o$ 'Address Book & Profile', and edit your saved information. Changes will take effect on all future orders immediately.\nKeywords: update, account, email, phone, number, delivery, addresses, security"
+    },
+    {
+      "id": "FAQ-066",
+      "category": "Account & Security",
+      "question": "How does your Customer Loyalty Rewards Program work?",
+      "answer": "Our Rewards Program features 4 tiers: Bronze, Silver, Gold, and VIP. You earn 1 point for every $1 spent. 100 points = $5 reward voucher. Gold and VIP members enjoy free return shipping, early access to sales, and exclusive birthday discounts.",
+      "keywords": [
+        "customer",
+        "loyalty",
+        "rewards",
+        "program",
+        "work",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding How does your Customer Loyalty Rewards Program work?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How does your Customer Loyalty Rewards Program work?\nAnswer: Our Rewards Program features 4 tiers: Bronze, Silver, Gold, and VIP. You earn 1 point for every $1 spent. 100 points = $5 reward voucher. Gold and VIP members enjoy free return shipping, early access to sales, and exclusive birthday discounts.\nKeywords: customer, loyalty, rewards, program, work, account, security"
+    },
+    {
+      "id": "FAQ-067",
+      "category": "Account & Security",
+      "question": "What is 'Subscribe & Save' and how do I manage recurring deliveries?",
+      "answer": "'Subscribe & Save' provides automatic recurring deliveries of essential consumables with a 10% discount and free shipping on every cycle. You can adjust frequency, change shipment dates, or cancel anytime from your 'Subscriptions' dashboard.",
+      "keywords": [
+        "subscribe",
+        "save",
+        "manage",
+        "recurring",
+        "deliveries",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding What is 'Subscribe & Save' and how do I manage recurring deliveries?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: What is 'Subscribe & Save' and how do I manage recurring deliveries?\nAnswer: 'Subscribe & Save' provides automatic recurring deliveries of essential consumables with a 10% discount and free shipping on every cycle. You can adjust frequency, change shipment dates, or cancel anytime from your 'Subscriptions' dashboard.\nKeywords: subscribe, save, manage, recurring, deliveries, account, security"
+    },
+    {
+      "id": "FAQ-068",
+      "category": "Account & Security",
+      "question": "How do I cancel or pause my recurring subscription?",
+      "answer": "To pause or cancel, go to 'Account' $ o$ 'My Subscriptions', select your active subscription, and click 'Pause Next Delivery' or 'Cancel Subscription'. There are no cancellation penalties or hidden fees.",
+      "keywords": [
+        "cancel",
+        "pause",
+        "recurring",
+        "subscription",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Cancel my order",
+        "Can I cancel an item?",
+        "Stop my order before shipping"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How do I cancel or pause my recurring subscription?\nAnswer: To pause or cancel, go to 'Account' $ o$ 'My Subscriptions', select your active subscription, and click 'Pause Next Delivery' or 'Cancel Subscription'. There are no cancellation penalties or hidden fees.\nKeywords: cancel, pause, recurring, subscription, account, security"
+    },
+    {
+      "id": "FAQ-069",
+      "category": "Account & Security",
+      "question": "How do I unsubscribe from marketing emails and SMS promotions?",
+      "answer": "You can click the 'Unsubscribe' link at the bottom of any promotional email, or reply 'STOP' to any SMS notification. You will continue to receive important transactional emails (order confirmations and tracking updates).",
+      "keywords": [
+        "unsubscribe",
+        "marketing",
+        "emails",
+        "sms",
+        "promotions",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding How do I unsubscribe from marketing emails and SMS promotions?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How do I unsubscribe from marketing emails and SMS promotions?\nAnswer: You can click the 'Unsubscribe' link at the bottom of any promotional email, or reply 'STOP' to any SMS notification. You will continue to receive important transactional emails (order confirmations and tracking updates).\nKeywords: unsubscribe, marketing, emails, sms, promotions, account, security"
+    },
+    {
+      "id": "FAQ-070",
+      "category": "Account & Security",
+      "question": "Can I enable Two-Factor Authentication (2FA) for my account?",
+      "answer": "Yes! We strongly recommend 2FA. Go to 'Account Settings' $ o$ 'Security' $ o$ 'Two-Factor Authentication' and link your authenticator app (Google Authenticator, Authy) or mobile phone for SMS verification codes on login.",
+      "keywords": [
+        "enable",
+        "two-factor",
+        "authentication",
+        "2fa",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding Can I enable Two-Factor Authentication (2FA) for my account?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: Can I enable Two-Factor Authentication (2FA) for my account?\nAnswer: Yes! We strongly recommend 2FA. Go to 'Account Settings' $ o$ 'Security' $ o$ 'Two-Factor Authentication' and link your authenticator app (Google Authenticator, Authy) or mobile phone for SMS verification codes on login.\nKeywords: enable, two-factor, authentication, 2fa, account, security"
+    },
+    {
+      "id": "FAQ-071",
+      "category": "Account & Security",
+      "question": "How can I request a full export or permanent deletion of my personal data?",
+      "answer": "In accordance with GDPR and CCPA privacy standards, you can submit a data export or data deletion request under 'Account Settings' $ o$ 'Privacy Preferences' or by emailing privacy@example.com.",
+      "keywords": [
+        "request",
+        "full",
+        "export",
+        "permanent",
+        "deletion",
+        "personal",
+        "data",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Tell me about account & security",
+        "Question regarding How can I request a full export or permanent deletion of my personal data?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How can I request a full export or permanent deletion of my personal data?\nAnswer: In accordance with GDPR and CCPA privacy standards, you can submit a data export or data deletion request under 'Account Settings' $ o$ 'Privacy Preferences' or by emailing privacy@example.com.\nKeywords: request, full, export, permanent, deletion, personal, data, account, security"
+    },
+    {
+      "id": "FAQ-072",
+      "category": "Account & Security",
+      "question": "How can I remove a saved credit card or payment method?",
+      "answer": "Log in, navigate to 'Account Settings' $ o$ 'Payment Methods', and click 'Delete' next to any saved card. Your card details will be permanently purged from the secure token vault.",
+      "keywords": [
+        "remove",
+        "saved",
+        "credit",
+        "card",
+        "payment",
+        "method",
+        "account",
+        "security"
+      ],
+      "synthetic_queries": [
+        "Payment declined at checkout",
+        "Payment methods accepted",
+        "Can I pay with PayPal or Apple Pay?"
+      ],
+      "search_document": "Category: Account & Security\nQuestion: How can I remove a saved credit card or payment method?\nAnswer: Log in, navigate to 'Account Settings' $ o$ 'Payment Methods', and click 'Delete' next to any saved card. Your card details will be permanently purged from the secure token vault.\nKeywords: remove, saved, credit, card, payment, method, account, security"
+    },
+    {
+      "id": "FAQ-073",
+      "category": "Customer Support & Escalation",
+      "question": "What are your customer support operating hours?",
+      "answer": "Our automated AI Assistant is available 24/7/365 to handle inquiries. Our Live Human Support team operates Monday through Friday from 8:00 AM to 8:00 PM EST, and Saturday through Sunday from 9:00 AM to 5:00 PM EST.",
+      "keywords": [
+        "are",
+        "customer",
+        "support",
+        "operating",
+        "hours",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding What are your customer support operating hours?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: What are your customer support operating hours?\nAnswer: Our automated AI Assistant is available 24/7/365 to handle inquiries. Our Live Human Support team operates Monday through Friday from 8:00 AM to 8:00 PM EST, and Saturday through Sunday from 9:00 AM to 5:00 PM EST.\nKeywords: are, customer, support, operating, hours, escalation"
+    },
+    {
+      "id": "FAQ-074",
+      "category": "Customer Support & Escalation",
+      "question": "How do I speak or connect directly with a live human support agent?",
+      "answer": "You can request human escalation at any time by typing 'I want to talk to an agent' or 'human support' in this chat. If an agent is available during operating hours, you will be connected in real time; otherwise, an escalation ticket will be opened with priority handling.",
+      "keywords": [
+        "speak",
+        "connect",
+        "directly",
+        "with",
+        "live",
+        "human",
+        "support",
+        "agent",
+        "customer",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding How do I speak or connect directly with a live human support agent?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: How do I speak or connect directly with a live human support agent?\nAnswer: You can request human escalation at any time by typing 'I want to talk to an agent' or 'human support' in this chat. If an agent is available during operating hours, you will be connected in real time; otherwise, an escalation ticket will be opened with priority handling.\nKeywords: speak, connect, directly, with, live, human, support, agent, customer, escalation"
+    },
+    {
+      "id": "FAQ-075",
+      "category": "Customer Support & Escalation",
+      "question": "What happens when my issue is escalated to a human supervisor?",
+      "answer": "When an issue escalates, the system generates a unique Ticket ID (e.g., TICK-20260816-XXXX) containing your entire chat transcript, order history, and reason for handoff. A senior customer care specialist reviews the ticket and responds via email within 2 to 4 business hours.",
+      "keywords": [
+        "happens",
+        "issue",
+        "escalated",
+        "human",
+        "supervisor",
+        "customer",
+        "support",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Speak with a human agent",
+        "Customer service phone number",
+        "Talk to a real representative"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: What happens when my issue is escalated to a human supervisor?\nAnswer: When an issue escalates, the system generates a unique Ticket ID (e.g., TICK-20260816-XXXX) containing your entire chat transcript, order history, and reason for handoff. A senior customer care specialist reviews the ticket and responds via email within 2 to 4 business hours.\nKeywords: happens, issue, escalated, human, supervisor, customer, support, escalation"
+    },
+    {
+      "id": "FAQ-076",
+      "category": "Customer Support & Escalation",
+      "question": "How can I check the status of an existing escalation ticket?",
+      "answer": "You can check your ticket status by providing your Ticket ID to this assistant or by replying directly to the escalation confirmation email received from our support team.",
+      "keywords": [
+        "check",
+        "status",
+        "existing",
+        "escalation",
+        "ticket",
+        "customer",
+        "support"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding How can I check the status of an existing escalation ticket?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: How can I check the status of an existing escalation ticket?\nAnswer: You can check your ticket status by providing your Ticket ID to this assistant or by replying directly to the escalation confirmation email received from our support team.\nKeywords: check, status, existing, escalation, ticket, customer, support"
+    },
+    {
+      "id": "FAQ-077",
+      "category": "Customer Support & Escalation",
+      "question": "How do I report a bug, checkout error, or website crash?",
+      "answer": "If you encounter a technical bug or checkout error, please message our support team with details, your device/browser type, and screenshots if possible. Our engineering team reviews all technical reports promptly.",
+      "keywords": [
+        "report",
+        "bug",
+        "checkout",
+        "error",
+        "website",
+        "crash",
+        "customer",
+        "support",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding How do I report a bug, checkout error, or website crash?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: How do I report a bug, checkout error, or website crash?\nAnswer: If you encounter a technical bug or checkout error, please message our support team with details, your device/browser type, and screenshots if possible. Our engineering team reviews all technical reports promptly.\nKeywords: report, bug, checkout, error, website, crash, customer, support, escalation"
+    },
+    {
+      "id": "FAQ-078",
+      "category": "Customer Support & Escalation",
+      "question": "How do I file a formal dispute or corporate complaint?",
+      "answer": "If your experience was unsatisfactory and could not be resolved by standard support, you may file a formal customer complaint by emailing resolutions@example.com. A member of our Executive Support Team will reach out within 24 hours.",
+      "keywords": [
+        "file",
+        "formal",
+        "dispute",
+        "corporate",
+        "complaint",
+        "customer",
+        "support",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding How do I file a formal dispute or corporate complaint?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: How do I file a formal dispute or corporate complaint?\nAnswer: If your experience was unsatisfactory and could not be resolved by standard support, you may file a formal customer complaint by emailing resolutions@example.com. A member of our Executive Support Team will reach out within 24 hours.\nKeywords: file, formal, dispute, corporate, complaint, customer, support, escalation"
+    },
+    {
+      "id": "FAQ-079",
+      "category": "Customer Support & Escalation",
+      "question": "Do you have a customer support phone number I can call?",
+      "answer": "Our primary support channels are 24/7 AI Chat and Email. VIP members can access dedicated toll-free phone support at 1-800-555-NEXUS during business hours (Mon-Fri 8 AM-8 PM EST).",
+      "keywords": [
+        "you",
+        "have",
+        "customer",
+        "support",
+        "phone",
+        "number",
+        "call",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding Do you have a customer support phone number I can call?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: Do you have a customer support phone number I can call?\nAnswer: Our primary support channels are 24/7 AI Chat and Email. VIP members can access dedicated toll-free phone support at 1-800-555-NEXUS during business hours (Mon-Fri 8 AM-8 PM EST).\nKeywords: you, have, customer, support, phone, number, call, escalation"
+    },
+    {
+      "id": "FAQ-080",
+      "category": "Customer Support & Escalation",
+      "question": "Where can I download your mobile app for iOS and Android?",
+      "answer": "Our official mobile app is available for free download on the Apple App Store and Google Play Store. App users receive push notifications for flash sales, order tracking alerts, and exclusive mobile-only discounts.",
+      "keywords": [
+        "download",
+        "mobile",
+        "app",
+        "ios",
+        "android",
+        "customer",
+        "support",
+        "escalation"
+      ],
+      "synthetic_queries": [
+        "Tell me about customer support & escalation",
+        "Question regarding Where can I download your mobile app for iOS and Android?"
+      ],
+      "search_document": "Category: Customer Support & Escalation\nQuestion: Where can I download your mobile app for iOS and Android?\nAnswer: Our official mobile app is available for free download on the Apple App Store and Google Play Store. App users receive push notifications for flash sales, order tracking alerts, and exclusive mobile-only discounts.\nKeywords: download, mobile, app, ios, android, customer, support, escalation"
+    }
+  ]
+}
