@@ -31,7 +31,25 @@ class LocalFallbackEngine:
         customer_info: Optional[Dict[str, Any]] = None,
         order_info: Optional[Dict[str, Any]] = None
     ) -> str:
-        """Synthesize a grounded answer strictly from the retrieved FAQ context."""
+        """Synthesize a grounded answer strictly from the retrieved FAQ context or order data."""
+        query_lower = query.lower()
+
+        # Check if query is answering an order status/tracking query with live order_info
+        if order_info and any(w in query_lower for w in ["order", "package", "track", "delivery", "status", "ship", "where", "arrive", "cancel", "item"]):
+            order_id = order_info.get("order_id", "your order")
+            status = order_info.get("status", "Processing")
+            carrier = order_info.get("tracking_carrier") or "FedEx"
+            trk_num = order_info.get("tracking_number") or "N/A"
+            eta = order_info.get("estimated_delivery") or "Pending"
+            items = order_info.get("items", [])
+            items_str = ", ".join([f"{it.get('name', 'Item')} (x{it.get('quantity', 1)})" for it in items]) if items else "your ordered items"
+
+            greeting = f"Hello {customer_info['full_name'].split()[0]}, " if customer_info and customer_info.get("full_name") else ""
+            return (
+                f"{greeting}your order **{order_id}** is currently **{status}** with {carrier} (Tracking: `{trk_num}`). "
+                f"The estimated delivery is **{eta}**. It includes: {items_str}."
+            )
+
         if not formatted_context or "No relevant articles" in formatted_context:
             return "[UNKNOWN_OR_ESCALATE]"
 
@@ -165,16 +183,33 @@ class GeminiClient:
                 print(f"[GeminiClient] Live API error: {e}. Activating fallback synthesizer.")
 
         # Fallback path if API key is absent or call failed
-        # Extract formatted context and query from prompt if present
         context_match = re.search(r'=== KNOWLEDGE BASE CONTEXT ===\n(.*?)(?=\n===|\Z)', prompt, re.DOTALL)
         query_match = re.search(r'=== CUSTOMER CURRENT MESSAGE ===\n(.*?)(?=\nINSTRUCTIONS|\Z)', prompt, re.DOTALL)
+        cust_match = re.search(r'=== CUSTOMER PROFILE ===\nName:\s*([^\n]+)', prompt)
+        order_id_match = re.search(r'=== ACTIVE ORDER DATA ===\nOrder ID:\s*([^\n]+)\nStatus:\s*([^\n]+)\nCarrier:\s*([^\n]+)\nEstimated Delivery:\s*([^\n]+)', prompt)
 
         context_str = context_match.group(1).strip() if context_match else ""
         query_str = query_match.group(1).strip() if query_match else prompt
 
+        parsed_cust = {"full_name": cust_match.group(1).strip()} if cust_match else None
+        parsed_order = None
+        if order_id_match:
+            carrier_str = order_id_match.group(3).strip()
+            carrier_name = carrier_str.split("(")[0].strip()
+            trk_num = carrier_str.split("(")[1].replace(")", "").strip() if "(" in carrier_str else "N/A"
+            parsed_order = {
+                "order_id": order_id_match.group(1).strip(),
+                "status": order_id_match.group(2).strip(),
+                "tracking_carrier": carrier_name,
+                "tracking_number": trk_num,
+                "estimated_delivery": order_id_match.group(4).strip()
+            }
+
         return self.fallback_engine.synthesize_grounded_reply(
             query=query_str,
-            formatted_context=context_str
+            formatted_context=context_str,
+            customer_info=parsed_cust,
+            order_info=parsed_order
         )
 
     def generate_grounded_response(
@@ -196,15 +231,29 @@ class GeminiClient:
             order_info=order_info
         )
 
-        if not self.is_using_live_api():
-            return self.fallback_engine.synthesize_grounded_reply(
-                query=query,
-                formatted_context=formatted_context,
-                customer_info=customer_info,
-                order_info=order_info
-            )
+        if self.is_using_live_api():
+            try:
+                res = self.generate(full_prompt, system_instruction=GROUNDED_SYSTEM_INSTRUCTION)
+                if res and res != "[UNKNOWN_OR_ESCALATE]":
+                    return res
+                # If API returned unknown or empty, but order_info was provided, synthesize order
+                if order_info and any(w in query.lower() for w in ["order", "package", "track", "delivery", "status", "ship", "where", "arrive", "cancel"]):
+                    return self.fallback_engine.synthesize_grounded_reply(
+                        query=query,
+                        formatted_context=formatted_context,
+                        customer_info=customer_info,
+                        order_info=order_info
+                    )
+                return res
+            except Exception:
+                pass
 
-        return self.generate(full_prompt, system_instruction=GROUNDED_SYSTEM_INSTRUCTION)
+        return self.fallback_engine.synthesize_grounded_reply(
+            query=query,
+            formatted_context=formatted_context,
+            customer_info=customer_info,
+            order_info=order_info
+        )
 
 
 _gemini_client_instance: Optional[GeminiClient] = None

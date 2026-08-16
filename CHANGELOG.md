@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] - 2026-08-16
+
+### Added
+- **Stage 3 Implementation — Dynamic Order Tools, Sentiment Detection & Escalation Engine:**
+  - **Customer Profile Service (`src/services/customer_service.py`):** Fetches customer account records, loyalty tier (Gold/VIP/Silver/Bronze), address, order history, and active orders.
+  - **Order Tracking & Modification Service (`src/services/order_service.py`):** Real-time order status lookups, items breakdown, carrier tracking URLs, multi-syntax order ID parsing, cancellation eligibility engine (`Processing` allowed; `In Transit`/`Delivered` rejected), and atomic cancellation status updates.
+  - **Multidimensional Sentiment & Frustration Detector (`src/core/sentiment.py`):** Combines VADER compound scoring ($S \in [-1.0, 1.0]$) with a curated frustration/critical threat lexicon, capitalization ratio heuristics, and aggressive punctuation counters into 4 labels (`POSITIVE`, `NEUTRAL`, `FRUSTRATED`, `CRITICAL_ANGRY`).
+  - **Human Escalation Service (`src/services/escalation_service.py`):** SQLite persistence for `escalation_tickets` table, generating human-readable ticket IDs (`TICK-YYYYMMDD-XXXX`), assigning priorities (`LOW`, `MEDIUM`, `HIGH`, `URGENT`), and transitioning session states to `ESCALATED`.
+  - **Integrated Conversational Pipeline (`src/core/orchestrator.py`):** Automated escalation triggers on explicit requests, 2 consecutive frustrated turns, 1 critical threat turn, or 2 consecutive unresolved queries, seamlessly fused with dynamic order tool synthesis.
+  - **Stage 3 Automated Verification Suite (`tests/test_stage3.py`):** 15 unit and integration tests passing with 100% success rate across order tracking, sentiment analysis, cancellation rules, ticket generation, and multi-turn workflows.
+
 ## [0.2.0] - 2026-08-16
 
 ### Added

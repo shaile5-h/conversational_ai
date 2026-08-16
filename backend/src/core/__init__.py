@@ -1,4 +1,4 @@
-"""Core NLP, RAG, Memory, Routing and LLM Orchestration Modules"""
+"""Core NLP, RAG, Memory, Routing, Sentiment, and LLM Orchestration Modules"""
 
 from src.core.embeddings import get_embedder, EmbeddingManager
 TextEmbedder = EmbeddingManager
@@ -11,6 +11,15 @@ from src.core.memory import (
     SessionState,
     Turn,
     reformulate_query
+)
+from src.core.sentiment import (
+    get_sentiment_detector,
+    SentimentDetector,
+    SentimentResult,
+    LABEL_POSITIVE,
+    LABEL_NEUTRAL,
+    LABEL_FRUSTRATED,
+    LABEL_CRITICAL_ANGRY
 )
 from src.core.prompts import (
     GROUNDED_SYSTEM_INSTRUCTION,
@@ -48,6 +57,13 @@ __all__ = [
     "SessionState",
     "Turn",
     "reformulate_query",
+    "get_sentiment_detector",
+    "SentimentDetector",
+    "SentimentResult",
+    "LABEL_POSITIVE",
+    "LABEL_NEUTRAL",
+    "LABEL_FRUSTRATED",
+    "LABEL_CRITICAL_ANGRY",
     "GROUNDED_SYSTEM_INSTRUCTION",
     "OUT_OF_SCOPE_REPLY",
     "DEFAULT_SUGGESTED_ACTIONS",
