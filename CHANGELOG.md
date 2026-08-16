@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.2.0] - 2026-08-16
+
+### Added
+- **Stage 2 Implementation — Core RAG Engine, Gemini 2.5 Flash & Grounded Orchestrator:**
+  - **Hybrid RAG Engine (`src/core/rag_engine.py`):** High-level retrieval pipeline querying 80 curated FAQs via FAISS (dense) + BM25 (sparse) with Reciprocal Rank Fusion (RRF), confidence score gating ($\tau = 0.62$), and structured `RetrievedDoc` return types.
+  - **Multi-Turn Session Memory (`src/core/memory.py`):** `SessionMemoryManager` with sliding context window ($k=6$), contextual state tracking (`active_order_id`, `escalation_status`, `unresolved_count`), and contextual query reformulation / pronoun coreference resolution.
+  - **Grounded Prompt Engineering (`src/core/prompts.py`):** Strict grounding system instructions, context builders, anti-hallucination guardrails (`[UNKNOWN_OR_ESCALATE]`), FAQ citation formatting (`[FAQ-xxx]`), and dynamic onboarding suggestions.
+  - **Intent Router & Guardrails (`src/core/router.py`):** Fast regex and semantic pattern classifier routing across 5 distinct intents: `GREETING_ONBOARDING`, `FAQ_KNOWLEDGE_QUERY`, `ORDER_TRACKING`, `OUT_OF_SCOPE`, and `HUMAN_ESCALATION`.
+  - **LLM Client & Local Fallback Engine (`src/core/llm_client.py`):** Google Gemini 2.5 Flash integration with temperature $T=0.1$, Top-P $0.95$, and deterministic context-grounded fallback synthesizer for offline/keyless testing.
+  - **Grounded Conversational Orchestrator (`src/core/orchestrator.py`):** End-to-end multi-turn pipeline orchestrating session state, query reformulation, intent classification, RAG retrieval, LLM synthesis, and response assembly.
+  - **Automated Stage 2 Test Suite (`tests/test_stage2.py`):** 12 comprehensive unit and integration tests verifying RAG retrieval precision, sliding window memory, pronoun coreference, intent classification, out-of-scope polite rejection, zero-hallucination gating, and end-to-end multi-turn conversation flow.
+
 ## [0.1.0] - 2026-08-16
 
 ### Added

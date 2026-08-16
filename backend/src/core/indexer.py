@@ -193,6 +193,7 @@ class FAQIndexer:
         rrf_scores: Dict[str, float] = {}
         faq_by_id: Dict[str, Dict[str, Any]] = {}
         dense_scores: Dict[str, float] = {}
+        bm25_scores: Dict[str, float] = {}
 
         for rank, item in enumerate(dense_results, start=1):
             fid = item["id"]
@@ -203,6 +204,7 @@ class FAQIndexer:
         for rank, item in enumerate(bm25_results, start=1):
             fid = item["id"]
             rrf_scores[fid] = rrf_scores.get(fid, 0.0) + (1.0 / (60.0 + rank))
+            bm25_scores[fid] = item.get("score", 0.0)
             if fid not in faq_by_id:
                 faq_by_id[fid] = item
 
@@ -212,11 +214,24 @@ class FAQIndexer:
         ranked_results = []
         for fid in sorted_fids[:top_k]:
             item = dict(faq_by_id[fid])
-            # Use dense similarity score if available for threshold gating
-            score = dense_scores.get(fid, item.get("score", 0.5))
-            item["confidence_score"] = float(score)
-            item["rrf_score"] = float(rrf_scores[fid])
-            item["is_confident"] = bool(score >= sim_threshold)
+            d_score = dense_scores.get(fid, 0.0)
+            b_score = bm25_scores.get(fid, 0.0)
+            rrf_val = rrf_scores[fid]
+
+            # High confidence if:
+            # 1. Direct dense cosine similarity >= sim_threshold
+            # 2. Both dense and BM25 agree (rrf_val >= 0.025 and d_score >= 0.45)
+            # 3. Dense score >= 0.50 and strong BM25 match (b_score >= 0.60)
+            is_conf = (
+                d_score >= sim_threshold or
+                (rrf_val >= 0.025 and d_score >= 0.45) or
+                (d_score >= 0.50 and b_score >= 0.60)
+            )
+            final_conf = max(d_score, 0.70 if (is_conf and d_score < sim_threshold) else d_score)
+            
+            item["confidence_score"] = float(final_conf)
+            item["rrf_score"] = float(rrf_val)
+            item["is_confident"] = bool(is_conf)
             ranked_results.append(item)
 
         return ranked_results
