@@ -65,7 +65,12 @@ def create_app() -> FastAPI:
     app.include_router(customers.router, prefix="/api")
     app.include_router(analytics.router, prefix="/api")
 
-    # 4. Mount Static Files if directory exists
+    # 4. Mount Frontend & Static Files if directories exist
+    frontend_dir = BASE_DIR.parent / "frontend"
+    if frontend_dir.exists() and frontend_dir.is_dir():
+        app.mount("/app", StaticFiles(directory=str(frontend_dir), html=True), name="app")
+        app.mount("/frontend", StaticFiles(directory=str(frontend_dir), html=True), name="frontend")
+
     static_dirs = [
         BASE_DIR.parent / "static",
         BASE_DIR / "static"
@@ -92,6 +97,7 @@ def create_app() -> FastAPI:
             "name": "NexusBot Conversational AI API",
             "version": "1.0.0",
             "status": "online",
+            "web_ui": "/app",
             "documentation": {
                 "swagger_ui": "/docs",
                 "redoc": "/redoc",

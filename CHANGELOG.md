@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.0] - 2026-08-16
+
+### Added
+- **Stage 5 Implementation — Modern Frontend Web UI, End-to-End Integration & Polish:**
+  - **Responsive Single-Page Interface (`frontend/index.html`):** Semantic, accessible interface with real-time chat, customer switcher, and interactive order hub.
+  - **Modern CSS Design System (`frontend/css/style.css`):** Fluid styling, Google Fonts (`Inter` + `JetBrains Mono`), tailored HSL color tokens, micro-animations, glassmorphic cards, and order tracking progress steppers.
+  - **Modular Client Controller (`frontend/js/api.js`, `frontend/js/app.js`):** Asynchronous API wrapper, state management, lightweight markdown renderer, suggested action chips, source citation accordions, interactive order cards, and customer profile synchronization.
+  - **User Feedback & Rating System:** Thumbs up / down buttons with categorized modal reviews for dissatisfied turns.
+  - **Human Escalation Experience:** Urgent ticket banner with simulated live agent queue positioning and real-time handoff state.
+  - **Telemetry & Metrics Dashboard:** Interactive analytics modal displaying total sessions, message counts, escalation rates, sentiment polarity, and feedback ratios.
+  - **End-to-End Verification Suite (`backend/tests/test_stage5_e2e.py`):** 2 integration tests verifying static asset delivery and complete multi-turn user journeys.
+
 ## [0.4.0] - 2026-08-16
 
 ### Added

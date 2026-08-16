@@ -15,6 +15,12 @@ class Settings(BaseSettings):
     # LLM Settings
     GEMINI_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-2.5-flash"
+    FALLBACK_MODELS: list[str] = [
+        "gemini-2.5-flash-lite",
+        "gemini-flash-latest",
+        "gemini-3.5-flash-lite",
+        "gemini-3.7-flash"
+    ]
     
     # Paths
     DATABASE_PATH: str = str(BASE_DIR / "data" / "conversational_ai.db")
