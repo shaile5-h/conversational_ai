@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.4.0] - 2026-08-16
+
+### Added
+- **Stage 4 Implementation — FastAPI REST API, Persistence & Feedback Loop:**
+  - **FastAPI REST Application (`src/api/app.py`):** Configured application factory with CORS middleware, request latency headers (`X-Process-Time-Ms`), static file mounting, and interactive Swagger UI at `/docs` and ReDoc at `/redoc`.
+  - **Typed Pydantic DTOs (`src/api/schemas.py`):** Typed models for `ChatRequest`, `ChatResponse`, `SessionResponse`, `FeedbackSubmitRequest`, `DislikedFeedbackItem`, and `AnalyticsMetricsResponse`.
+  - **Chat Conversational Route (`src/api/routes/chat.py`):** `POST /api/chat` orchestrating intent routing, RAG retrieval, order tools, sentiment analysis, response grounding, and dual database turn persistence.
+  - **Session Management Route (`src/api/routes/session.py`):** `POST /api/session`, `GET /api/session/{session_id}`, and `DELETE /api/session/{session_id}` for session creation, history resumption, and lifecycle control.
+  - **Feedback Loop & Retraining Route (`src/api/routes/feedback.py`):** `POST /api/feedback` recording thumbs up/down with review comments, `GET /api/feedback/disliked` retrieving weak responses, and `GET /api/feedback/export` saving negative feedback to JSON.
+  - **Order & Customer Endpoints (`src/api/routes/orders.py`, `src/api/routes/customers.py`):** `GET /api/orders/{order_id}`, `POST /api/orders/{order_id}/cancel`, `GET /api/customers`, and `GET /api/customers/{customer_id}`.
+  - **Analytics & Telemetry Route (`src/api/routes/analytics.py`):** `GET /api/analytics/metrics` and `GET /api/analytics/escalations` summarizing session totals, escalation rates, sentiment averages, and intent distributions.
+  - **Server Launcher & Postman (`backend/server.py`, `backend/postman_collection.json`):** Dedicated server script for port 8000 and comprehensive Postman API test collection.
+  - **Automated API Verification Suite (`tests/test_stage4_api.py`):** 11 integration tests verifying all REST endpoints with `fastapi.testclient.TestClient`.
+
 ## [0.3.0] - 2026-08-16
 
 ### Added
